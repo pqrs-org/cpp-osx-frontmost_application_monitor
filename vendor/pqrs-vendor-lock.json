@@ -1,0 +1,9 @@
+[
+  "nod",
+  "pqrs_dispatcher",
+  "pqrs_gsl",
+  "pqrs_hash",
+  "pqrs_json",
+  "pqrs_osx_autorelease_pool",
+  "ut"
+]
